@@ -113,7 +113,7 @@ body{
     }
 }
 .main-content{
-    background-image: url(/IMG/men\ men.jpg);
+    background-image: url(../IMG/men\ men.jpg);
     width: 100%;
     height: 140vh;
     background-repeat: no-repeat;
@@ -220,7 +220,7 @@ body{
     & .box:nth-child(1){
         grid-column: span 2;
         grid-row: span 2;
-        background-image: url(/IMG/men\ copy.jpg);
+        background-image: url(../IMG/men\ copy.jpg);
         width: 600px;
         height: 600px;
         position: relative;
@@ -262,7 +262,7 @@ body{
         }
     }
     & .box:nth-child(2){
-        background-image: url(/IMG/women1.jpg);
+        background-image: url(../IMG/women1.jpg);
         & .text2{
             left: 15px;
             top: 30px;
@@ -283,7 +283,7 @@ body{
         }
     }
     & .box:nth-child(3){
-        background-image: url(/IMG/watch.jpg);
+        background-image: url(../IMG/watch.jpg);
         & .text3{
             left: 15px;
             top: 30px;
@@ -306,7 +306,7 @@ body{
     & .box:nth-child(4){
         grid-column: span 2;
         width: 620px;
-        background-image: url(/IMG/bage.jpg);
+        background-image: url(../IMG/bage.jpg);
         & .text4{
             left: 30px;
             top: 30px;
@@ -419,7 +419,7 @@ body{
         width: 610px;
         height: 200px;
         border-radius: 5px;
-        background-image: url(/IMG/men1.jpg);
+        background-image: url(../IMG/men1.jpg);
         box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 1px 3px 1px;
         position: relative;
         & .text{
@@ -447,7 +447,7 @@ body{
         width: 610px;
         height: 200px;
         border-radius: 5px;
-        background-image: url(/IMG/women2.jpg);
+        background-image: url(../IMG/women2.jpg);
         box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 1px 3px 1px;
         position: relative;
          & .text{
